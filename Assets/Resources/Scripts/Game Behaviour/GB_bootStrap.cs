@@ -1,9 +1,11 @@
 ﻿using UnityEngine;
-using System.Collections;
+using UnityEngine.SceneManagement;
 
-public class GB_bootStrap : MonoBehaviour {
+public class GB_bootStrap : MonoBehaviour
+{
 
-	public void Start() {
-		Application.LoadLevel(Application.loadedLevel + 1);
-	}
+    private void Start()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+    }
 }
